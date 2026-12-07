@@ -37,7 +37,7 @@ def extract_svg_path(svg_filename):
 
 def generate_user_map():
     # Read in data
-    df = pd.read_csv('src/colibre_users.txt', sep=r'\s+')
+    df = pd.read_csv('src/colibre_users.txt', sep=r'\s+', comment='#')
 
 
     # Combine names for same affiliation

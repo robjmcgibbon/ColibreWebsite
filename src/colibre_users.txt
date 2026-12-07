@@ -161,3 +161,5 @@ Name                                                   Affiliation              
 "Haotian Chen"                                         "Eindhoven University of Technology"         51.4476     5.487227
 "Xiaoxuan Chen"                                        "USTC"                                       31.8218     117.2801
 "Yiqing Song"                                          "University of Bonn"                         50.7328     7.103927
+### Repeated users (moved institutes after publishing a paper, now working on new paper)
+"Filip Husko"                                          "Ruđer Bošković Institute"                   45.8298     15.98722

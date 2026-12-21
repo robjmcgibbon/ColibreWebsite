@@ -22,7 +22,7 @@
 #         # TODO: Remove when these runs have progressed further
 #         if (run == 'L0050N1504/Thermal') and (snap == 127):
 #             continue
-#         if (run == 'L0100N3008/Thermal') and (snap >= 92):
+#         if (run == 'L0100N3008/Thermal') and (snap == 127):
 #             continue
 #
 #         base_dir= '/cosma8/data/dp004/colibre/Runs'
